@@ -1,0 +1,8 @@
+[2026-07-20 14:23:45] FIREWALL src=192.168.1.100 dst=10.0.0.50 action=ALLOW port=443 bytes=15234
+2026-07-20T14:23:45Z, auth-server, LOGIN, alice, 192.168.1.100, SUCCESS
+Jul 20 14:23:45 dns-server named [1234]: query: malicious.example.com IN A from 192.168.1.100
+{"timestamp": "2026-07-20 14:23:45", "event": "FILE_ACCESS", "user": "bob", "file": "/etc/passwd", "action": "READ"}
+[2026-07-20 14:23:45] FIREWALL src=192.168.1.100 dst=10.0.0.50 action=ALLOW port=443 bytes=15234
+INVALID_LOG_FORMAT_TEST_LINE_FOR_ERROR_HANDLER_1
+Jul 20 14:24:10 auth-server LOGIN bob 192.168.1.105 FAILURE
+[2026-07-20 14:25:00] FIREWALL src=10.0.0.15 dst=8.8.8.8 action=DENY port=53 bytes=512

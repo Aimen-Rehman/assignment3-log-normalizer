@@ -1,0 +1,68 @@
+[
+  {
+    "timestamp": "2026-07-20T14:23:45Z",
+    "source_ip": "192.168.1.100",
+    "event_type": "FIREWALL",
+    "user": "SYSTEM",
+    "action": "ALLOW",
+    "target": "10.0.0.50",
+    "bytes": 15234,
+    "status": "VALID",
+    "original_log": "[2026-07-20 14:23:45] FIREWALL src=192.168.1.100 dst=10.0.0.50 action=ALLOW port=443 bytes=15234"
+  },
+  {
+    "timestamp": "2026-07-20T14:23:45Z",
+    "source_ip": "192.168.1.100",
+    "event_type": "DNS",
+    "user": "SYSTEM",
+    "action": "QUERY",
+    "target": "malicious.example.com",
+    "bytes": 0,
+    "status": "FLAGGED",
+    "original_log": "Jul 20 14:23:45 dns-server named [1234]: query: malicious.example.com IN A from 192.168.1.100"
+  },
+  {
+    "timestamp": "2026-07-20T14:23:45Z",
+    "source_ip": "UNKNOWN",
+    "event_type": "FILE_ACCESS",
+    "user": "bob",
+    "action": "READ",
+    "target": "/etc/passwd",
+    "bytes": 0,
+    "status": "VALID",
+    "original_log": "{\"timestamp\": \"2026-07-20 14:23:45\", \"event\": \"FILE_ACCESS\", \"user\": \"bob\", \"file\": \"/etc/passwd\", \"action\": \"READ\"}"
+  },
+  {
+    "timestamp": "2026-07-20T14:23:45Z,",
+    "source_ip": "192.168.1.100",
+    "event_type": "AUTH",
+    "user": "alice",
+    "action": "SUCCESS",
+    "target": "auth-server",
+    "bytes": 0,
+    "status": "FLAGGED",
+    "original_log": "2026-07-20T14:23:45Z, auth-server, LOGIN, alice, 192.168.1.100, SUCCESS"
+  },
+  {
+    "timestamp": "2026-07-20T14:24:10Z",
+    "source_ip": "192.168.1.105",
+    "event_type": "AUTH",
+    "user": "bob",
+    "action": "FAILURE",
+    "target": "UNKNOWN",
+    "bytes": 0,
+    "status": "VALID",
+    "original_log": "Jul 20 14:24:10 auth-server LOGIN bob 192.168.1.105 FAILURE"
+  },
+  {
+    "timestamp": "2026-07-20T14:25:00Z",
+    "source_ip": "10.0.0.15",
+    "event_type": "FIREWALL",
+    "user": "SYSTEM",
+    "action": "DENY",
+    "target": "8.8.8.8",
+    "bytes": 512,
+    "status": "VALID",
+    "original_log": "[2026-07-20 14:25:00] FIREWALL src=10.0.0.15 dst=8.8.8.8 action=DENY port=53 bytes=512"
+  }
+]

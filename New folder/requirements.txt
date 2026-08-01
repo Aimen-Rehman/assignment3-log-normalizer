@@ -1,0 +1,2 @@
+# Python standard libraries used (Python >= 3.9)
+# No external pip packages required for core normalizer.
